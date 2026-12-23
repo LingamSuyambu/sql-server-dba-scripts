@@ -97,6 +97,11 @@ First time on a slow server? Go in this order: [`running-now.sql`](performance/r
 ./test/Test-Scripts.ps1 -ServerInstance localhost -Database SalesDb
 ```
 
+## Tested on
+
+- SQL Server 2025 (17.0.1000.7), Standard Developer Edition, December 2026: all 27 SQL Server scripts run without errors.
+- Not tested yet: older versions and the two scripts in `azure-sql`. If you run them there, please open an issue with your version and the result, good or bad.
+
 ## About
 
 Maintained by Linga, a .NET and SQL Server architect who writes [SQL & Cloud Lab](https://sqlcloudlab.blogspot.com/). The scripts come from the guides there, which are drafted with AI assistance and checked against Microsoft documentation. Found a mistake or a version where a script fails? Please open an issue with the version number and the error.
